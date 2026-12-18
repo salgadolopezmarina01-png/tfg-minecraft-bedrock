@@ -1,0 +1,14 @@
+build/
+*.class
+*.jar
+*.zip
+*.mcpack
+*.mcworld
+__pycache__/
+*.pyc
+.env
+server.properties
+logs/
+*.log
+world/
+Minigames/
