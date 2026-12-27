@@ -1,0 +1,7 @@
+name: BedrockMapLabels
+version: 1.0.0
+main: es.tfg.bedrockmaplabels.BedrockMapLabels
+api-version: '1.21'
+load: POSTWORLD
+softdepend: [floodgate]
+authors: [Marina]
