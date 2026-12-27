@@ -1,7 +1,7 @@
 import json, os, uuid, zipfile
 
 SRC_ZIP = os.path.expanduser("~/APDMinigames_Resources_1.21.8.zip")
-OUT_PACK = os.path.expanduser("~/MinecraftServer_1.21.8/plugins/Geyser-Spigot/packs/APDMinigames_Bedrock.mcpack")
+OUT_PACK = os.path.expanduser("~/MinecraftCrossServer/plugins/Geyser-Spigot/packs/APDMinigames_Bedrock.mcpack")
 
 with zipfile.ZipFile(SRC_ZIP, "r") as zin:
     java_sounds = json.loads(zin.read("assets/minecraft/sounds.json").decode("utf-8"))

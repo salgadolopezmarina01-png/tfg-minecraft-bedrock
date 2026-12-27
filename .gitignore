@@ -16,7 +16,7 @@ private-key
 /plugins_bak/
 /chunker_test/
 /tfg-minecraft-bedrock/
-/MinecraftServer_1.21.8/
+/MinecraftCrossServer/
 
 # Comprimidos, binarios de terceros y temporales
 /apd-minigames.jar
@@ -27,7 +27,7 @@ private-key
 *.class
 *.zip
 
-# Logs, cachés y runtime (por si decides incluir algo de MinecraftServer_1.21.8/)
+# Logs, cachés y runtime (por si decides incluir algo de MinecraftCrossServer/)
 **/logs/
 **/crash-reports/
 **/cache/
@@ -59,7 +59,7 @@ private-key
 /plugins_bak/
 /chunker_test/
 /tfg-minecraft-bedrock/
-/MinecraftServer_1.21.8/
+/MinecraftCrossServer/
 
 # Comprimidos, binarios de terceros y temporales
 /apd-minigames.jar
@@ -70,7 +70,7 @@ private-key
 *.class
 *.zip
 
-# Logs, cachés y runtime (por si decides incluir algo de MinecraftServer_1.21.8/)
+# Logs, cachés y runtime (por si decides incluir algo de MinecraftCrossServer/)
 **/logs/
 **/crash-reports/
 **/cache/

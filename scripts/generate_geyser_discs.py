@@ -1,7 +1,7 @@
 import json, os, zipfile
 
 SRC_ZIP = os.path.expanduser("~/APDMinigames_Resources_1.21.8.zip")
-MAP_DIR = os.path.expanduser("~/MinecraftServer_1.21.8/plugins/Geyser-Spigot/custom_mappings")
+MAP_DIR = os.path.expanduser("~/MinecraftCrossServer/plugins/Geyser-Spigot/custom_mappings")
 MAP_FILE = os.path.join(MAP_DIR, "apd_discs.json")
 
 with zipfile.ZipFile(SRC_ZIP, "r") as zin:

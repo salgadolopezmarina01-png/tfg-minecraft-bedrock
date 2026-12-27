@@ -1,7 +1,7 @@
 import json, os, uuid, zipfile
 
 SRC_ZIP = os.path.expanduser("~/APDMinigames_Resources_1.21.8.zip")
-PACK_PATH = os.path.expanduser("~/MinecraftServer_1.21.8/plugins/Geyser-Spigot/packs/APDMinigames_Bedrock.mcpack")
+PACK_PATH = os.path.expanduser("~/MinecraftCrossServer/plugins/Geyser-Spigot/packs/APDMinigames_Bedrock.mcpack")
 TMP_PATH = PACK_PATH + ".tmp"
 
 texture_data = {

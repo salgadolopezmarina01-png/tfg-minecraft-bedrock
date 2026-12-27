@@ -28,7 +28,7 @@ services:
       UID: "1003"
       GID: "1003"
     volumes:
-      - /home/usu-tfg/MinecraftServer_1.21.8:/data
+      - /home/usu-tfg/MinecraftCrossServer:/data
     networks:
       - inter-project
     restart: unless-stopped
