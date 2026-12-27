@@ -1,0 +1,202 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:music_disc_far": [
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_1",
+        "bedrock_options": {
+          "icon": "apd_disc_1"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-1"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_2",
+        "bedrock_options": {
+          "icon": "apd_disc_2"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-2"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_3",
+        "bedrock_options": {
+          "icon": "apd_disc_3"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-3"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_4",
+        "bedrock_options": {
+          "icon": "apd_disc_4"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-4"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_5",
+        "bedrock_options": {
+          "icon": "apd_disc_5"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-5"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_6",
+        "bedrock_options": {
+          "icon": "apd_disc_6"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-6"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_7",
+        "bedrock_options": {
+          "icon": "apd_disc_7"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-7"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_8",
+        "bedrock_options": {
+          "icon": "apd_disc_8"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-8"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_9",
+        "bedrock_options": {
+          "icon": "apd_disc_9"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-9"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_10",
+        "bedrock_options": {
+          "icon": "apd_disc_10"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-10"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_11",
+        "bedrock_options": {
+          "icon": "apd_disc_11"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-11"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_12",
+        "bedrock_options": {
+          "icon": "apd_disc_12"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-12"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_13",
+        "bedrock_options": {
+          "icon": "apd_disc_13"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-13"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_14",
+        "bedrock_options": {
+          "icon": "apd_disc_14"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-14"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:music_disc_far",
+        "bedrock_identifier": "apd_custom:disc_15",
+        "bedrock_options": {
+          "icon": "apd_disc_15"
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "value": "disc-15"
+        }
+      }
+    ]
+  }
+}

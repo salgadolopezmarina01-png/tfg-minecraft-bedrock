@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ocultos del sistema (.ssh, .ssh_github, .cache, .config, .local, .bashrc, etc.)
 .*
 !.gitignore
@@ -83,3 +84,19 @@ private-key
 **/whitelist.json
 **/banned-ips.json
 **/banned-players.json
+=======
+build/
+*.class
+*.jar
+*.zip
+*.mcpack
+*.mcworld
+__pycache__/
+*.pyc
+.env
+server.properties
+logs/
+*.log
+world/
+Minigames/
+>>>>>>> 1762a47233fb446576f4108886b0db94c16a1a84
