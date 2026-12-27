@@ -1,0 +1,85 @@
+# Ocultos del sistema (.ssh, .ssh_github, .cache, .config, .local, .bashrc, etc.)
+.*
+!.gitignore
+
+# Claves privadas y secretos
+private-key
+*.pem
+*.key
+.env
+*.env
+**/floodgate/key.pem
+**/server.properties
+
+# Carpetas que no interesa subir (o pendientes de revisar)
+/plugins_bak/
+/chunker_test/
+/tfg-minecraft-bedrock/
+/MinecraftServer_1.21.8/
+
+# Comprimidos, binarios de terceros y temporales
+/apd-minigames.jar
+/APDMinigames_Resources_1.21.8.zip
+*.bak
+*.tmp
+*.swp
+*.class
+*.zip
+
+# Logs, cachés y runtime (por si decides incluir algo de MinecraftServer_1.21.8/)
+**/logs/
+**/crash-reports/
+**/cache/
+**/libraries/
+**/versions/
+**/bundler/
+**/debug/
+**/session.lock
+**/usercache.json
+**/ops.json
+**/whitelist.json
+**/banned-ips.json
+**/banned-players.json
+EOFcat << 'EOF' > /home/usu-tfg/.gitignore
+# Ocultos del sistema (.ssh, .ssh_github, .cache, .config, .local, .bashrc, etc.)
+.*
+!.gitignore
+
+# Claves privadas y secretos
+private-key
+*.pem
+*.key
+.env
+*.env
+**/floodgate/key.pem
+**/server.properties
+
+# Carpetas que no interesa subir (o pendientes de revisar)
+/plugins_bak/
+/chunker_test/
+/tfg-minecraft-bedrock/
+/MinecraftServer_1.21.8/
+
+# Comprimidos, binarios de terceros y temporales
+/apd-minigames.jar
+/APDMinigames_Resources_1.21.8.zip
+*.bak
+*.tmp
+*.swp
+*.class
+*.zip
+
+# Logs, cachés y runtime (por si decides incluir algo de MinecraftServer_1.21.8/)
+**/logs/
+**/crash-reports/
+**/cache/
+**/libraries/
+**/versions/
+**/bundler/
+**/debug/
+**/session.lock
+**/usercache.json
+**/ops.json
+**/whitelist.json
+**/banned-ips.json
+**/banned-players.json

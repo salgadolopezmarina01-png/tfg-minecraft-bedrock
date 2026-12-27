@@ -1,0 +1,39 @@
+services:
+  mqtt-tfg:
+    image: eclipse-mosquitto:2
+    container_name: mqtt-tfg
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    networks:
+      inter-project:
+        ipv4_address: 10.0.4.2
+    restart: unless-stopped
+
+  mc-tfg:
+    image: itzg/minecraft-server:java21
+    container_name: minecraft-tfg-java
+    tty: true
+    stdin_open: true
+    depends_on:
+      - mqtt-tfg
+    ports:
+      - "25565:25565/tcp"
+      - "25565:25565/udp"
+      - "25575:19132/tcp"
+      - "25575:19132/udp"
+    environment:
+      EULA: "TRUE"
+      TYPE: "PAPER"
+      VERSION: "1.21.8"
+      MEMORY: "4G"
+      UID: "1003"
+      GID: "1003"
+    volumes:
+      - /home/usu-tfg/MinecraftServer_1.21.8:/data
+    networks:
+      - inter-project
+    restart: unless-stopped
+
+networks:
+  inter-project:
+    external: true

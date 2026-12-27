@@ -1,0 +1,43 @@
+services:
+  mc:
+    restart: always
+    image: itzg/minecraft-server:java21
+    tty: true
+    stdin_open: true
+    ports:
+      - "24454:24454"
+      - "25565:25565"
+      - "25565:25565/udp"
+      - "25575:25575"
+      - "9100:9100"
+    environment:
+      TZ: "Europe/Madrid"
+      ENABLE_RCON: "TRUE"
+      EULA: "TRUE"
+      TYPE: PAPER
+      MEMORY: 10G
+      VERSION: "1.21.8"
+      USE_AIKAR_FLAGS: "TRUE"
+    volumes:
+      # attach the relative directory 'data' to the container's /data path
+      - ../MinecraftServer_1.21.8:/data
+    networks:
+      - prometheus
+      - shared
+
+  prometheus:
+    image: prom/prometheus:latest
+    restart: always
+    container_name: agent
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    networks:
+     - prometheus
+
+networks:
+  prometheus:
+  shared:
+    external: true
+    name: inter-project
