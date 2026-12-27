@@ -100,3 +100,9 @@ logs/
 world/
 Minigames/
 >>>>>>> 1762a47233fb446576f4108886b0db94c16a1a84
+
+# Copias sueltas en la raíz (la versión buena está en scripts/)
+/convert_pack.py
+/count_world_elements.py
+/generate_geyser_discs.py
+/update_pack_discs.py
